@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/adarshsingh-codes/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/adarshsingh-codes/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adarshsingh-codes/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/adarshsingh-codes/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adarshsingh-codes/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2574-left-and-right-sum-differences](https://github.com/adarshsingh-codes/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adarshsingh-codes/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/adarshsingh-codes/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/adarshsingh-codes/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1480-running-sum-of-1d-array](https://github.com/adarshsingh-codes/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/adarshsingh-codes/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/adarshsingh-codes/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2574-left-and-right-sum-differences](https://github.com/adarshsingh-codes/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 ## Two Pointers
