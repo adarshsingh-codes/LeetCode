@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adarshsingh-codes/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/adarshsingh-codes/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1208-get-equal-substrings-within-budget](https://github.com/adarshsingh-codes/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
+| [1844-replace-all-digits-with-characters](https://github.com/adarshsingh-codes/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/adarshsingh-codes/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adarshsingh-codes/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
